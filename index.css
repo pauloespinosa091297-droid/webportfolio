@@ -146,6 +146,10 @@ nav a {
  color: #003363;
 }
 
+.map-iframe {
+  border: 0;
+}
+
 }
 /* Project CSS ends */
 
